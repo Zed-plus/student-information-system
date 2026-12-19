@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CGPA Calculator</title>
+    <link rel="stylesheet" href="design.css">
+</head>
+
+<body>
+
+    <div id="box">
+
+        <h1>CGPA Calculator</h1>
+        <p>Write the name of your course and your grade (from 0 to 4)</p>
+
+        <!-- the courses will be added here -->
+        <div id="courses">
+            <div class="course">
+                <input type="text" class="cname" placeholder="Course name">
+                <input type="number" class="cgrade" placeholder="Grade">
+                <button onclick="deleteCourse(this)">Delete</button>
+            </div>
+        </div>
+
+        <button id="addbutton" onclick="addCourse()">Add Course</button>
+        <br><br>
+
+        <button id="calcbutton" onclick="calculate()">Calculate</button>
+        <button id="clearbutton" onclick="clearAll()">Clear</button>
+
+        <!-- result part -->
+        <div id="resultbox">
+            <h2>Your CGPA is:</h2>
+            <h1 id="answer"></h1>
+            <p id="message"></p>
+        </div>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
